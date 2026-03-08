@@ -1,1 +1,1 @@
-# Pharmacy-similator
+# mezuniyet projesi
